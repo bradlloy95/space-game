@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://w2f4nu12b3sn"]
+
+[ext_resource type="Texture2D" uid="uid://c63mgoaqb3x2d" path="res://assets/moon.png" id="1_530pw"]
+[ext_resource type="Script" uid="uid://ctf1nhmuay4d0" path="res://scripts/earth.gd" id="1_q6it2"]
+
+[node name="Moon" type="Node2D"]
+script = ExtResource("1_q6it2")
+
+[node name="Body" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+texture = ExtResource("1_530pw")

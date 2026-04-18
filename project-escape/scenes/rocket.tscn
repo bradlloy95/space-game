@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://bu4du2scc4mvj"]
+
+[ext_resource type="Texture2D" uid="uid://csd0dngoaieeo" path="res://assets/rocket2.png" id="1_3341w"]
+[ext_resource type="Script" uid="uid://gu61whtuw3jv" path="res://scripts/rocket.gd" id="1_dkv7l"]
+
+[node name="Rocket" type="CharacterBody2D"]
+script = ExtResource("1_dkv7l")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_3341w")
+metadata/_edit_lock_ = true
+
+[node name="PowerBar" type="ProgressBar" parent="."]
+modulate = Color(1, 0, 0, 1)
+offset_left = 19.0
+offset_top = -20.0
+offset_right = 23.0
+offset_bottom = 19.0
+fill_mode = 2
+show_percentage = false

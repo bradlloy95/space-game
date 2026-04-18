@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bkefvvdukyiog"]
+
+[ext_resource type="Texture2D" uid="uid://ekk21eccxs8i" path="res://assets/sun.png" id="1_cojbh"]
+[ext_resource type="Script" uid="uid://d3vmnriof7ggk" path="res://scripts/sun.gd" id="1_fdjia"]
+
+[node name="Sun" type="Node2D" groups=["gravity_sources"]]
+script = ExtResource("1_fdjia")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 4
+texture_repeat = 1
+texture = ExtResource("1_cojbh")

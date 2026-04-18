@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bmk3stn8ua14b"]
+
+[ext_resource type="Texture2D" uid="uid://cjini236seswg" path="res://Vibrant cosmic nebulae in deep space.png" id="1_resrl"]
+
+[node name="VibrantCosmicNebulaeInDeepSpace" type="Sprite2D"]
+position = Vector2(578.388, 322.397)
+rotation = 1.5708
+scale = Vector2(0.6329, 0.748974)
+texture = ExtResource("1_resrl")
